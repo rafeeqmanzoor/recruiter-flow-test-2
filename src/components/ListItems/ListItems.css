@@ -1,0 +1,54 @@
+.loadingSpinner {
+  margin-top: 10px;
+  justify-self: center;
+  height: 2.1rem;
+  width: 6.25rem;
+  svg {
+    height: 15px;
+    width: 65px;
+  }
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  background: linear-gradient(135deg, #f0f4f8 0%, #d9e7fa 100%);
+}
+
+.buttonListContainer {
+  overflow: scroll;
+  height: 100%;
+  width: 50%;
+}
+
+.addButton {
+  background: #4caf50;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  float: right;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  width: 8.25rem;
+}
+
+.addLoadingSpinner {
+  display: block !important;
+  svg {
+    height: 15px;
+    width: 20px;
+    fill: red;
+  }
+}
+
+.addButton:hover {
+  background: #388e3c;
+}
